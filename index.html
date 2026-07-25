@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boîte à Outils — Documentation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Boîte à Outils JS</h1>
+      <p>10 fonctions utilitaires — documentation</p>
+    </header>
+
+    <div class="layout">
+      <nav class="sidebar" aria-label="Sommaire">
+        <ul>
+          <li>
+            <a href="#estPair"
+              ><span class="badge nombres">Nombres</span> estPair</a
+            >
+          </li>
+          <li>
+            <a href="#maxDeDeux"
+              ><span class="badge nombres">Nombres</span> maxDeDeux</a
+            >
+          </li>
+          <li>
+            <a href="#factorielle"
+              ><span class="badge nombres">Nombres</span> factorielle</a
+            >
+          </li>
+          <li>
+            <a href="#inverserChaine"
+              ><span class="badge chaines">Chaînes</span> inverserChaine</a
+            >
+          </li>
+          <li>
+            <a href="#compterVoyelles"
+              ><span class="badge chaines">Chaînes</span> compterVoyelles</a
+            >
+          </li>
+          <li>
+            <a href="#estPalindrome"
+              ><span class="badge chaines">Chaînes</span> estPalindrome</a
+            >
+          </li>
+          <li>
+            <a href="#convertirTemperature"
+              ><span class="badge conversion">Conversion</span>
+              convertirTemperature</a
+            >
+          </li>
+          <li>
+            <a href="#calculerTVA"
+              ><span class="badge conversion">Conversion</span> calculerTVA</a
+            >
+          </li>
+          <li>
+            <a href="#sansDoublons"
+              ><span class="badge tableaux">Tableaux</span> sansDoublons</a
+            >
+          </li>
+          <li>
+            <a href="#fibonacci"
+              ><span class="badge tableaux">Tableaux</span> fibonacci</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <main class="contenu">
+        <section id="estPair">
+          <h2>estPair(n) <span class="badge nombres">Nombres</span></h2>
+          <p class="signature">estPair(n) → boolean</p>
+          <p>Vérifie si un nombre est pair.</p>
+          <pre><code>estPair(4)   // → <span id="r1"></span>
+estPair(7)   // → <span id="r2"></span></code></pre>
+        </section>
+
+        <section id="maxDeDeux">
+          <h2>maxDeDeux(a, b) <span class="badge nombres">Nombres</span></h2>
+          <p class="signature">maxDeDeux(a, b) → number</p>
+          <p>Retourne le plus grand de deux nombres.</p>
+          <pre><code>maxDeDeux(12, 25)  // → <span id="r3"></span>
+maxDeDeux(99, 3)   // → <span id="r4"></span></code></pre>
+        </section>
+
+        <section id="factorielle">
+          <h2>factorielle(n) <span class="badge nombres">Nombres</span></h2>
+          <p class="signature">factorielle(n) → number</p>
+          <p>Calcule n! par itération.</p>
+          <pre><code>factorielle(5)  // → <span id="r5"></span>
+factorielle(0)  // → <span id="r6"></span></code></pre>
+        </section>
+
+        <section id="inverserChaine">
+          <h2>
+            inverserChaine(texte) <span class="badge chaines">Chaînes</span>
+          </h2>
+          <p class="signature">inverserChaine(texte) → string</p>
+          <p>Inverse l'ordre des caractères.</p>
+          <pre><code>inverserChaine("bonjour")    // → <span id="r7"></span>
+inverserChaine("JS")         // → <span id="r8"></span></code></pre>
+        </section>
+
+        <section id="compterVoyelles">
+          <h2>
+            compterVoyelles(texte) <span class="badge chaines">Chaînes</span>
+          </h2>
+          <p class="signature">compterVoyelles(texte) → number</p>
+          <p>Compte les voyelles (accents inclus).</p>
+          <pre><code>compterVoyelles("bonjour")  // → <span id="r9"></span>
+compterVoyelles("rhythm")   // → <span id="r10"></span></code></pre>
+        </section>
+
+        <section id="estPalindrome">
+          <h2>
+            estPalindrome(texte) <span class="badge chaines">Chaînes</span>
+          </h2>
+          <p class="signature">estPalindrome(texte) → boolean</p>
+          <p>Vérifie si la chaîne se lit de même dans les deux sens.</p>
+          <pre><code>estPalindrome("Kayak")    // → <span id="r11"></span>
+estPalindrome("bonjour")  // → <span id="r12"></span></code></pre>
+        </section>
+
+        <section id="convertirTemperature">
+          <h2>
+            convertirTemperature(c)
+            <span class="badge conversion">Conversion</span>
+          </h2>
+          <p class="signature">convertirTemperature(c) → number</p>
+          <p>Convertit Celsius → Fahrenheit.</p>
+          <pre><code>convertirTemperature(0)   // → <span id="r13"></span> °F
+convertirTemperature(37)  // → <span id="r14"></span> °F</code></pre>
+        </section>
+
+        <section id="calculerTVA">
+          <h2>
+            calculerTVA(prix, taux)
+            <span class="badge conversion">Conversion</span>
+          </h2>
+          <p class="signature">calculerTVA(prix, taux) → number</p>
+          <p>Calcule le prix TTC (taux en décimal).</p>
+          <pre><code>calculerTVA(100, 0.20)     // → <span id="r15"></span>
+calculerTVA(49.99, 0.055)  // → <span id="r16"></span></code></pre>
+        </section>
+
+        <section id="sansDoublons">
+          <h2>
+            sansDoublons(tableau) <span class="badge tableaux">Tableaux</span>
+          </h2>
+          <p class="signature">sansDoublons(tableau) → Array</p>
+          <p>Supprime les doublons d'un tableau.</p>
+          <pre><code>sansDoublons([1,2,2,3])        // → <span id="r17"></span>
+sansDoublons(["a","b","a"])    // → <span id="r18"></span></code></pre>
+        </section>
+
+        <section id="fibonacci">
+          <h2>fibonacci(n) <span class="badge tableaux">Tableaux</span></h2>
+          <p class="signature">fibonacci(n) → Array</p>
+          <p>Génère les n premiers termes de Fibonacci.</p>
+          <pre><code>fibonacci(8)  // → <span id="r19"></span>
+fibonacci(1)  // → <span id="r20"></span></code></pre>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <p>Boîte à outils — Semaine 7</p>
+    </footer>
+
+    <script src="utils.js"></script>
+    <script src="demo.js"></script>
+  </body>
+</html>
